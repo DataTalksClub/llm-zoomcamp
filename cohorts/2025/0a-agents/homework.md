@@ -376,4 +376,4 @@ Now we use the MCP server for function calling!
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/llm-zoomcamp-2025/homework/agents
+* Submit your results here: https://datatalks.club/courses/llm-zoomcamp-2025/homework/agents

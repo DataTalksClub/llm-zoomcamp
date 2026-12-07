@@ -138,5 +138,5 @@ How many completion tokens did you get in response?
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/llm-zoomcamp-2024/homework/hw2
+* Submit your results here: https://datatalks.club/courses/llm-zoomcamp-2024/homework/hw2
 * It's possible that your answers won't match exactly. If it's the case, select the closest one.

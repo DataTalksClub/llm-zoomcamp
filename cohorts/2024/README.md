@@ -6,7 +6,7 @@ Important links:
 - [Pre-Course Q&A Stream](https://www.youtube.com/watch?v=YuxVHZ88hfg&list=PL3MmuxUbc_hKiIVNf7DeEt_tGjypOYtKV)
 - [Course Launch Stream](https://www.youtube.com/watch?v=ifpqpB1ksGc)
 - [2024 Edition Youtube Playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hKiIVNf7DeEt_tGjypOYtKV)
-- [Course management platform](https://courses.datatalks.club/llm-zoomcamp-2024/)
+- [Course management platform](https://datatalks.club/courses/llm-zoomcamp/2024)
 
 [**LLM Zoomcamp 2024 Competition**](https://github.com/DataTalksClub/llm-zoomcamp/tree/main/cohorts/2024/competition#llm-zoomcamp-2024-competition)
 

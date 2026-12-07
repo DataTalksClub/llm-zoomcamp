@@ -128,5 +128,5 @@ Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm
 
 ## Submitting the Solutions
 
-* Form for submitting: https://courses.datatalks.club/llm-zoomcamp-2026/homework/hw3
+* Form for submitting: https://datatalks.club/courses/llm-zoomcamp-2026/homework/homework-03
 * Check the link above to see the due date

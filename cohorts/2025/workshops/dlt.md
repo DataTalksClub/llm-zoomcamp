@@ -90,4 +90,4 @@ in the target folder. During the data insertion process, a folder named db.qdran
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/llm-zoomcamp-2025/homework/dlt
+* Submit your results here: https://datatalks.club/courses/llm-zoomcamp-2025/homework/dlt
