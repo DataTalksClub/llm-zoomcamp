@@ -154,4 +154,4 @@ report the range it falls into:
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/llm-zoomcamp-2026/homework/dlt
+* Submit your results here: https://datatalks.club/courses/llm-zoomcamp-2026/homework/dlt

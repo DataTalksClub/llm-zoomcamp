@@ -5,7 +5,7 @@ Important links:
 - Pre-Course Q&A Stream: [video](https://www.youtube.com/live/8lgiOLMMKcY), [summary](/cohorts/2025/pre-course-q-a-stream-summary.md)
 - Course Launch Stream: [video](https://www.youtube.com/live/FgnelhEJFj0), [summary](/cohorts/2025/course-launch-stream-summary.md)
 - [2025 Edition Youtube Playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIoBpuc900htYF4uhEAbaT-)
-- [Course management platform](https://courses.datatalks.club/llm-zoomcamp-2025/)
+- [Course management platform](https://datatalks.club/courses/llm-zoomcamp/2025)
 
 
 [**Module 1: Introduction to LLMs and RAG**](01-intro)

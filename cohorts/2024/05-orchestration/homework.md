@@ -274,5 +274,5 @@ For the same query "When is the next cohort?". What's the ID of the top matching
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/llm-zoomcamp-2024/homework/hw5
+* Submit your results here: https://datatalks.club/courses/llm-zoomcamp-2024/homework/hw5
 * It's possible that your answers won't match exactly. If it's the case, select the closest one.

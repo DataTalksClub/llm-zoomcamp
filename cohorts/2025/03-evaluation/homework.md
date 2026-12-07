@@ -333,5 +333,5 @@ What's the average Rouge-1 F1?
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/llm-zoomcamp-2025/homework/hw3
+* Submit your results here: https://datatalks.club/courses/llm-zoomcamp-2025/homework/hw3
 * It's possible that your answers won't match exactly. If it's the case, select the closest one.

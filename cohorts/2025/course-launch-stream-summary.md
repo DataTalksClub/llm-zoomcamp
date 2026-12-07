@@ -88,7 +88,7 @@ The entire Zoomcamp revolves around building a **production-grade RAG (Retrieval
   - **[Legacy 2024 Content](https://youtube.com/playlist?list=PL3MmuxUbc_hKiIVNf7DeEt_tGjypOYtKV&si=l7lTHbVAUHks2AMP)**
 
 ### Homework & Submissions
-- **Platform**: [DataTalks.Club Course Platform](https://courses.datatalks.club/llm-zoomcamp-2025/)
+- **Platform**: [DataTalks.Club Course Platform](https://datatalks.club/courses/llm-zoomcamp/2025)
 - **Scoring**: Points-based system with public leaderboard
 - **Deadline**: 3 weeks after each module launch
 
@@ -298,7 +298,7 @@ If you find value in this course, consider supporting via [GitHub Sponsors](http
 | Resource | Link |
 |----------|------|
 | **Main Repository** | https://github.com/DataTalksClub/llm-zoomcamp |
-| **Course Platform** | https://courses.datatalks.club/llm-zoomcamp-2025/ |
+| **Course Platform** | https://datatalks.club/courses/llm-zoomcamp/2025 |
 | **2025 Playlist** | https://youtube.com/playlist?list=PL3MmuxUbc_hIoBpuc900htYF4uhEAbaT-&si=uwC6I0wFePjdmLdp |
 | **FAQ Document** | https://docs.google.com/document/d/1m2KexowAXTmexfC5rVTCSnaShvdUQ8Ag2IEiwBDHxN0/edit?usp=sharing |
 | **Slack Workspace** | https://datatalks.club/slack.html |

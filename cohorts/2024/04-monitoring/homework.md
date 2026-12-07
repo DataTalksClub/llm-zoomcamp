@@ -165,5 +165,5 @@ What's the average F-score in `rouge_2` across all the records?
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/llm-zoomcamp-2024/homework/hw4
+* Submit your results here: https://datatalks.club/courses/llm-zoomcamp-2024/homework/hw4
 * It's possible that your answers won't match exactly. If it's the case, select the closest one.

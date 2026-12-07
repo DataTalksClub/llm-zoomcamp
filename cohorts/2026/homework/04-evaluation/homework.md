@@ -339,5 +339,5 @@ Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/llm-zoomcamp-2026/homework/hw4
+* Submit your results here: https://datatalks.club/courses/llm-zoomcamp-2026/homework/homework-04
 * It's possible your answers won't match exactly. If so, select the closest one.

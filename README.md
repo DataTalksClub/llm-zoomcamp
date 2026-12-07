@@ -7,7 +7,7 @@
 
 <p>Learn Retrieval-Augmented Generation, vector search, embeddings, AI agents, function calling, evaluation, monitoring, hybrid search, reranking, and more - all in a free, open-source, hands-on course by <a href="https://datatalks.club/">DataTalks.Club</a>.</p>
 
-<a href="https://courses.datatalks.club/register/llm-zoomcamp/"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" /></a>
+<a href="https://datatalks.club/courses/llm-zoomcamp#register"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" /></a>
 
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
@@ -25,10 +25,10 @@
 | Course materials | [GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp) |
 | Video lectures | [YouTube playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLZFNgSad56pDBKK8KO0XIv) |
 | Documentation | [Zoomcamp Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics/) · [LLM Zoomcamp](https://datatalks.club/docs/courses/llm-zoomcamp/) |
-| Cohort schedule & deadlines | [courses.datatalks.club](https://courses.datatalks.club/llm-zoomcamp-2026) |
+| Cohort schedule & deadlines | [datatalks.club/courses](https://datatalks.club/courses/llm-zoomcamp/2026) |
 | Slack community | [#course-llm-zoomcamp](https://app.slack.com/client/T01ATQK62F8/C06TEGTGM3J) |
 | Announcements | [Telegram](https://t.me/llm_zoomcamp) |
-| 2025 cohort projects | [courses.datatalks.club/llm-zoomcamp-2025/projects](https://courses.datatalks.club/llm-zoomcamp-2025/projects) |
+| 2025 cohort projects | [datatalks.club/courses/llm-zoomcamp/2025/projects](https://datatalks.club/courses/llm-zoomcamp/2025/projects) |
 
 ## About the Course
 
@@ -60,14 +60,14 @@ There are two ways to follow the course: live and self-paced.
 
 | | Live Cohort | Self-Paced |
 |-|-|-|
-| Start | See [cohort schedule](https://courses.datatalks.club/llm-zoomcamp-2026) | Anytime |
+| Start | See [cohort schedule](https://datatalks.club/courses/llm-zoomcamp/2026) | Anytime |
 | Lectures | Pre-recorded | Pre-recorded |
 | Homework | Graded | Available but not scored |
 | Leaderboard | ✅ Yes | ❌ No |
 | Peer Review | ✅ Yes | ❌ No |
 | Certificate | ✅ Yes | ❌ No |
 | Cost | Free | Free |
-| Register | [Sign up here](https://courses.datatalks.club/register/llm-zoomcamp/) | Just start learning! |
+| Register | [Sign up here](https://datatalks.club/courses/llm-zoomcamp#register) | Just start learning! |
 
 > [!IMPORTANT]
 > "Live cohort" does not mean live classes. All lectures are pre-recorded. "Live" means working with others, having deadlines, getting your homework and project scored, review your peers, and getting a certificate at the end.
@@ -151,7 +151,7 @@ What you'll build:
 - News summarization and retrieval tool
 
 > [!NOTE]
-> See the full [capstone project guidelines](project.md) and browse [all 2025](https://courses.datatalks.club/llm-zoomcamp-2025/projects) and [2024](https://courses.datatalks.club/llm-zoomcamp-2024/projects) cohort submissions for inspiration.
+> See the full [capstone project guidelines](project.md) and browse [all 2025](https://datatalks.club/courses/llm-zoomcamp/2025/projects) and [2024](https://datatalks.club/courses/llm-zoomcamp/2024/projects) cohort submissions for inspiration.
 
 ## Certificate
 
