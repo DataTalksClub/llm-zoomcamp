@@ -3,7 +3,7 @@
 <img width="80%" src="images/llm-zoomcamp-2026.jpg" alt="LLM Zoomcamp 2026 - Free Course on Building LLM Applications with RAG, Agents, and Vector Search" />
 
 <h1>LLM Zoomcamp: Free Course on Building LLM Applications with RAG, Agents & Vector Search</h1>
-<h3>Go from LLM basics to a production-ready AI assistant in 10 weeks</h3>
+<h3>Go from LLM basics to a production-ready AI assistant</h3>
 
 <p>Learn Retrieval-Augmented Generation, vector search, embeddings, AI agents, function calling, evaluation, monitoring, hybrid search, reranking, and more - all in a free, open-source, hands-on course by <a href="https://datatalks.club/">DataTalks.Club</a>.</p>
 
@@ -32,7 +32,7 @@
 
 ## About the Course
 
-LLM Zoomcamp teaches you how to build practical, production-ready LLM applications step by step. Over 10 weeks you'll learn Retrieval-Augmented Generation, vector search, embeddings, AI agents, function calling, evaluation, monitoring, hybrid search, reranking, and more - all free, open-source, and hands-on.
+LLM Zoomcamp teaches you how to build practical, production-ready LLM applications step by step. Over six weeks of modules and a final project you'll learn Retrieval-Augmented Generation, vector search, embeddings, AI agents, function calling, evaluation, monitoring, hybrid search, reranking, and more - all free, open-source, and hands-on.
 
 ## Who Should Join
 

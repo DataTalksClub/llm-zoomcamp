@@ -15,7 +15,7 @@ cohorts:
 description: |
   LLM Zoomcamp is a free, hands-on course on building real-world applications with Large Language Models. You use hosted LLMs to build, evaluate, and monitor production-style RAG systems, working through agentic RAG, vector search, orchestration, evaluation, and monitoring before finishing with a capstone project.
 
-  LLMs themselves are treated as black boxes: the course is for people who want to build with LLMs rather than train them. Each cohort runs once a year and lasts about ten weeks, and all materials stay available for self-paced study in between.
+  LLMs themselves are treated as black boxes: the course is for people who want to build with LLMs rather than train them. Each cohort runs once a year: about six weeks of modules, then a final project with up to three submission attempts (the 2026 cohort ran from 8 June to 17 September). All materials stay available for self-paced study in between.
 outcome: Build, evaluate, and monitor production-style LLM applications.
 starting_point: You want to turn questions over your own documents into a working application.
 prerequisites: You can write Python and use the command line, with some Docker familiarity. You don't need prior ML or LLM experience.
