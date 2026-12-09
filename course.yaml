@@ -13,19 +13,19 @@ cohorts:
     content: cohorts/2024
     legacy: true
 description: |
-  LLM Zoomcamp is a free, hands-on course on building real-world applications with Large Language Models. You use hosted LLMs to build, evaluate, and monitor production-style RAG systems, working through agentic RAG, vector search, orchestration, evaluation, and monitoring before finishing with a capstone project.
+  LLM Zoomcamp is a free course on building applications with large language models. You use hosted LLMs to build RAG systems and agents, then evaluate and monitor them. Modules cover vector search, agentic RAG, and orchestration, then evaluation and monitoring. The course ends with a final project.
 
-  LLMs themselves are treated as black boxes: the course is for people who want to build with LLMs rather than train them. Each cohort runs once a year: about six weeks of modules, then a final project with up to three submission attempts (the 2026 cohort ran from 8 June to 17 September). All materials stay available for self-paced study in between.
-outcome: Build, evaluate, and monitor production-style LLM applications.
+  You use LLMs through their APIs and don't train them. Each cohort runs once a year: about six weeks of modules, then a final project with up to three submission attempts. The 2026 cohort ran from 8 June to 17 September, and the materials stay open between cohorts.
+outcome: Build, evaluate, and monitor production LLM applications.
 starting_point: You want to turn questions over your own documents into a working application.
 prerequisites: You can write Python and use the command line, with some Docker familiarity. You don't need prior ML or LLM experience.
 progression:
   - heading: Start with documents and questions about them
-    description: I want an LLM to answer from my own data instead of relying on a generic chat interface.
+    description: You have documents and want an LLM to answer questions from your own data.
   - heading: Practice retrieval, generation and evaluation
-    description: I build RAG and agentic workflows, then measure, improve, and monitor how they perform.
+    description: You build a RAG application and an agent, then measure how well they answer and monitor them.
   - heading: Finish with an evaluated and monitored LLM application
-    description: I turn a real dataset into an evaluated and monitored application that other people can use.
+    description: You build an application on a real dataset, with evaluation and monitoring, that other people can use.
 urls:
   repository: https://github.com/DataTalksClub/llm-zoomcamp
   docs: https://datatalks.club/docs/courses/llm-zoomcamp/
