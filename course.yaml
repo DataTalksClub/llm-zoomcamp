@@ -13,7 +13,7 @@ cohorts:
     content: cohorts/2024
     legacy: true
 description: |
-  LLM Zoomcamp is a free course on building applications with large language models. You use hosted LLMs to build RAG systems and agents, then evaluate and monitor them. Modules cover vector search, agentic RAG, and orchestration, then evaluation and monitoring. The course ends with a final project.
+  LLM Zoomcamp is a free course on building applications with large language models. You use hosted LLMs to build RAG systems and agents. You work through vector search, agentic RAG, and orchestration, then evaluation and monitoring.
 
   You use LLMs through their APIs and don't train them. Each cohort runs once a year: about six weeks of modules, then a final project with up to three submission attempts. The 2026 cohort ran from 8 June to 17 September, and the materials stay open between cohorts.
 outcome: Build, evaluate, and monitor production LLM applications.
@@ -25,7 +25,7 @@ progression:
   - heading: Practice retrieval, generation and evaluation
     description: You build a RAG application and an agent, then measure how well they answer and monitor them.
   - heading: Finish with an evaluated and monitored LLM application
-    description: You build an application on a real dataset, with evaluation and monitoring, that other people can use.
+    description: You build an application that other people can use, with a real dataset, evaluation, and monitoring.
 urls:
   repository: https://github.com/DataTalksClub/llm-zoomcamp
   docs: https://datatalks.club/docs/courses/llm-zoomcamp/
