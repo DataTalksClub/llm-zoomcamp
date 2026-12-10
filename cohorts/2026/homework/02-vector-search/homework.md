@@ -275,37 +275,33 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 
 Tag [@Alexey Grigorev](https://www.linkedin.com/in/agrigorev/) and [@DataTalksClub](https://www.linkedin.com/company/datatalks-club/) in your post - we'll like and comment to give your post more reach.
 
-```
-🚀 Module 2 of LLM Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 2 - Vector Search. Learned how to:
-
-✅ Turn text into embeddings with a lightweight ONNX model
-✅ Build vector search from scratch with numpy
-✅ Use minsearch for vector search, with chunking for long pages
-✅ Compare keyword and vector search, and combine them with hybrid search (RRF)
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course by @Alexey Grigorev - who else is learning to build with LLMs?
-
-You can sign up here: https://github.com/DataTalksClub/llm-zoomcamp/
-```
+> 🚀 Module 2 of LLM Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 2 - Vector Search. Learned how to:
+>
+> ✅ Turn text into embeddings with a lightweight ONNX model\
+> ✅ Build vector search from scratch with numpy\
+> ✅ Use minsearch for vector search, with chunking for long pages\
+> ✅ Compare keyword and vector search, and combine them with hybrid search (RRF)
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course by @Alexey Grigorev - who else is learning to build with LLMs?
+>
+> You can sign up here: https://github.com/DataTalksClub/llm-zoomcamp/
 
 ### Example post for X
 
-```
-🔍 Module 2 of LLM Zoomcamp done!
-
-- Embeddings with a lightweight ONNX model
-- Vector search from scratch with numpy
-- minsearch + chunking
-- Keyword vs vector, and hybrid search with RRF
-
-My solution: <LINK>
-
-Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm-zoomcamp/
-```
+> 🔍 Module 2 of LLM Zoomcamp done!
+>
+> - Embeddings with a lightweight ONNX model
+> - Vector search from scratch with numpy
+> - minsearch + chunking
+> - Keyword vs vector, and hybrid search with RRF
+>
+> My solution: [LINK]
+>
+> Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm-zoomcamp/
 
 ## Submit the results
 

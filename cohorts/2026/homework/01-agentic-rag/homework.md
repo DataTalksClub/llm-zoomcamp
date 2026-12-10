@@ -277,37 +277,33 @@ Don't worry about being perfect. Everyone starts somewhere, and people love foll
 
 Tag [@Alexey Grigorev](https://www.linkedin.com/in/agrigorev/) and [@DataTalksClub](https://www.linkedin.com/company/datatalks-club/) in your post - we'll like and comment to give your post more reach.
 
-```
-🚀 Module 1 of LLM Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 1 - Agentic RAG. Learned how to:
-
-✅ Build a RAG system from scratch in plain Python
-✅ Index and search documents with minsearch
-✅ Chunk long documents for better retrieval
-✅ Turn the RAG pipeline into an agent with function calling
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course by @Alexey Grigorev - who else is learning to build with LLMs?
-
-You can sign up here: https://github.com/DataTalksClub/llm-zoomcamp/
-```
+> 🚀 Module 1 of LLM Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 1 - Agentic RAG. Learned how to:
+>
+> ✅ Build a RAG system from scratch in plain Python\
+> ✅ Index and search documents with minsearch\
+> ✅ Chunk long documents for better retrieval\
+> ✅ Turn the RAG pipeline into an agent with function calling
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course by @Alexey Grigorev - who else is learning to build with LLMs?
+>
+> You can sign up here: https://github.com/DataTalksClub/llm-zoomcamp/
 
 ### Example post for Twitter/X
 
-```
-🤖 Module 1 of LLM Zoomcamp done!
-
-- RAG from scratch in plain Python
-- Search with minsearch
-- Chunking
-- Agents & function calling
-
-My solution: <LINK>
-
-Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm-zoomcamp/
-```
+> 🤖 Module 1 of LLM Zoomcamp done!
+>
+> - RAG from scratch in plain Python
+> - Search with minsearch
+> - Chunking
+> - Agents & function calling
+>
+> My solution: [LINK]
+>
+> Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm-zoomcamp/
 
 ## Submit the results
 

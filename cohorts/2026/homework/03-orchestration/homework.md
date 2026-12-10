@@ -94,37 +94,33 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 
 Tag [@Alexey Grigorev](https://www.linkedin.com/in/agrigorev/) and [@DataTalksClub](https://www.linkedin.com/company/datatalks-club/) in your post - we'll like and comment to give your post more reach.
 
-```
-🚀 Module 3 of LLM Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 3 - AI Orchestration with @Kestra. Learned how to:
-
-✅ Engineer context so the LLM gets the right information
-✅ Ground answers in real data with RAG
-✅ Build AI agents that decide which tools to call
-✅ Orchestrate multi-agent systems
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course by @Alexey Grigorev - who else is learning to build with LLMs?
-
-You can sign up here: https://github.com/DataTalksClub/llm-zoomcamp/
-```
+> 🚀 Module 3 of LLM Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 3 - AI Orchestration with @Kestra. Learned how to:
+>
+> ✅ Engineer context so the LLM gets the right information\
+> ✅ Ground answers in real data with RAG\
+> ✅ Build AI agents that decide which tools to call\
+> ✅ Orchestrate multi-agent systems
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course by @Alexey Grigorev - who else is learning to build with LLMs?
+>
+> You can sign up here: https://github.com/DataTalksClub/llm-zoomcamp/
 
 ### Example post for X
 
-```
-🤖 Module 3 of LLM Zoomcamp done!
-
-- AI orchestration with @kestra_io
-- Context engineering
-- RAG-grounded answers
-- AI agents & multi-agent systems
-
-My solution: <LINK>
-
-Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm-zoomcamp/
-```
+> 🤖 Module 3 of LLM Zoomcamp done!
+>
+> - AI orchestration with @kestra_io
+> - Context engineering
+> - RAG-grounded answers
+> - AI agents & multi-agent systems
+>
+> My solution: [LINK]
+>
+> Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm-zoomcamp/
 
 ## Submitting the Solutions
 

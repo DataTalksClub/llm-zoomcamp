@@ -305,37 +305,33 @@ Read more about the benefits [here](https://aishippingblog.com/p/benefits-of-lea
 
 Tag [@Alexey Grigorev](https://www.linkedin.com/in/agrigorev/) and [@DataTalksClub](https://www.linkedin.com/company/datatalks-club/) in your post - we'll like and comment to give your post more reach.
 
-```
-🚀 Module 4 of LLM Zoomcamp by @DataTalksClub complete!
-
-Just finished Module 4 - Evaluation. Learned how to:
-
-✅ Generate ground truth questions with an LLM and structured output
-✅ Measure retrieval quality with Hit Rate and MRR
-✅ Evaluate keyword, vector, and hybrid search on the same dataset
-✅ Replace gut-feeling with numbers when comparing search methods
-
-Here's my homework solution: <LINK>
-
-Following along with this amazing free course by @Alexey Grigorev - who else is learning to build with LLMs?
-
-You can sign up here: https://github.com/DataTalksClub/llm-zoomcamp/
-```
+> 🚀 Module 4 of LLM Zoomcamp by @DataTalksClub complete!
+>
+> Just finished Module 4 - Evaluation. Learned how to:
+>
+> ✅ Generate ground truth questions with an LLM and structured output\
+> ✅ Measure retrieval quality with Hit Rate and MRR\
+> ✅ Evaluate keyword, vector, and hybrid search on the same dataset\
+> ✅ Replace gut-feeling with numbers when comparing search methods
+>
+> Here's my homework solution: [LINK]
+>
+> Following along with this amazing free course by @Alexey Grigorev - who else is learning to build with LLMs?
+>
+> You can sign up here: https://github.com/DataTalksClub/llm-zoomcamp/
 
 ### Example post for X
 
-```
-📏 Module 4 of LLM Zoomcamp done!
-
-- Ground truth generation with structured output
-- Hit Rate and MRR
-- Evaluating keyword vs vector vs hybrid search
-- Measuring instead of guessing
-
-My solution: <LINK>
-
-Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm-zoomcamp/
-```
+> 📏 Module 4 of LLM Zoomcamp done!
+>
+> - Ground truth generation with structured output
+> - Hit Rate and MRR
+> - Evaluating keyword vs vector vs hybrid search
+> - Measuring instead of guessing
+>
+> My solution: [LINK]
+>
+> Free course by @Al_Grigor & @DataTalksClub: https://github.com/DataTalksClub/llm-zoomcamp/
 
 ## Submit the results
 
