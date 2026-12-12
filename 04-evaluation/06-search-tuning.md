@@ -185,8 +185,8 @@ way to compare settings with evidence.
 
 Grid search is fine when there are only a few settings. For a larger
 parameter space, use a smarter search strategy. You can sample random
-combinations, use Bayesian optimization, or keep a validation split so
-you don't overfit the evaluation set.
+combinations or use Bayesian optimization. Whichever strategy you choose,
+keep a separate final evaluation set so you can check for overfitting.
 
 For text search on our dataset, grid search takes about one second per
 combination. That makes it practical to try many options. When each
@@ -194,6 +194,57 @@ evaluation takes minutes instead of seconds, grid search becomes too
 expensive. In those cases, use Bayesian optimization with a library like
 hyperopt. It explores the parameter space more efficiently by focusing
 on combinations that are likely to improve the metric.
+
+## Keep a final evaluation set
+
+The scores above compare settings on the same questions used to select
+those settings. They are useful tuning results, but they do not show how
+well the chosen boosts generalize to unseen questions.
+
+Before running your own search, split the ground truth into a tuning set
+and a held-out evaluation set. We generated several questions per source
+document, so split by `document`, rather than by individual rows. This
+keeps questions derived from the same document on one side of the split:
+
+```python
+import random
+
+document_ids = sorted({q["document"] for q in ground_truth})
+random.Random(42).shuffle(document_ids)
+split_at = int(0.8 * len(document_ids))
+tuning_ids = set(document_ids[:split_at])
+
+tuning_ground_truth = [
+    q for q in ground_truth if q["document"] in tuning_ids
+]
+held_out_ground_truth = [
+    q for q in ground_truth if q["document"] not in tuning_ids
+]
+```
+
+Use `tuning_ground_truth` in place of `ground_truth` in the boost search
+above, then rebuild `df_results` from those results. Select and freeze the
+best boosts before evaluating the held-out questions:
+
+```python
+best = df_results.sort_values("mrr", ascending=False).iloc[0]
+held_out_result = evaluate(
+    held_out_ground_truth,
+    lambda query: search_boosts(
+        query,
+        question_boost=best["question"],
+        answer_boost=best["answer"],
+        section_boost=best["section"],
+    ),
+)
+print(held_out_result)
+```
+
+Keep all FAQ documents in the search index: we are holding out evaluation
+questions, not removing the documents search should retrieve. Report the
+split, tuning scores, and held-out scores separately. If you use held-out
+failures to change the boosts or other search settings, those questions
+have become tuning data; use a fresh holdout for a final estimate.
 
 ## Top-K tradeoffs
 
