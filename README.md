@@ -29,6 +29,7 @@
 | Slack community | [#course-llm-zoomcamp](https://app.slack.com/client/T01ATQK62F8/C06TEGTGM3J) |
 | Announcements | [Telegram](https://t.me/llm_zoomcamp) |
 | 2025 cohort projects | [datatalks.club/courses/llm-zoomcamp/2025/projects](https://datatalks.club/courses/llm-zoomcamp/2025/projects) |
+| Academy | [DataTalks.Club Academy](https://datatalks.club/academy/) for experienced developers in Berlin |
 
 ## About the Course
 
@@ -207,6 +208,10 @@ We actively encourage sharing your progress online throughout the course. Post w
 If you want extra support and structure while going through the course, [AI Shipping Labs](https://aishippinglabs.com/?utm_source=github&utm_medium=referral&utm_campaign=llm_zoomcamp_2026_june&utm_content=homepage) is an optional paid community focused on AI engineering. On top of the free course it adds office hours, accountability sprints, personalized onboarding, and member-only workshops. It is also a way to support the course.
 
 Everything we do at DataTalks.Club is free and will stay free. AI Shipping Labs is only for people who want extra on top of the free content. See the [AI Shipping Labs guide](https://datatalks.club/docs/courses/llm-zoomcamp/ai-shipping-labs/) for what's included and how membership works.
+
+## Academy
+
+For experienced developers who want structured, in-person training beyond this free course: [DataTalks.Club Academy](https://datatalks.club/academy/) in Berlin builds on these foundations with daily practice using Claude Code and Cursor on production AI systems.
 
 ## Sponsors
 
