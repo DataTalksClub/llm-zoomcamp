@@ -39,7 +39,7 @@ RAG system.
 ## Setup
 
 Prepare your environment the same way as in the module's
-[Environment](02-environment.md) lesson.
+[Environment](../../../../01-agentic-rag/02-environment.md) lesson.
 
 This homework needs one extra library: `gitsource`, which downloads files
 from a GitHub repository.
