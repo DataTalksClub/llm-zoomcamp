@@ -44,6 +44,7 @@ so you usually only need to change the `base_url`, API key, and model name.
 
 * [Together AI](https://www.together.ai/pricing) (no free tier; ~$5 minimum credit purchase)
 * [Replicate](https://replicate.com/pricing) (pay-per-use; only some "Try for Free" models)
+* [Morse](https://trymorse.ai/inference?src=gh-llm-zoomcamp) (pay-as-you-go, no subscription; uncensored and standard open-weight models such as DeepSeek, Qwen, GLM and Kimi; OpenAI-compatible, zero data retention)
 
 
 ## Local LLMs on CPUs
