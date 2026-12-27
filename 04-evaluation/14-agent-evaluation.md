@@ -283,6 +283,39 @@ Our judge can look at both:
 This lets us evaluate the final answer and the agent behavior in one
 place.
 
+## Exercise: check search coverage from tool outputs
+
+The trajectory above records the search tool's name and arguments. When a
+tool searches several sources, save its output as well so you can check
+which sources completed before judging the agent's answer.
+
+In an empty directory, use Python 3.10 or newer and run the following
+commands. This exercise downloads two recorded SuperSearch outputs.
+Inspecting them runs locally without a model or search API calls.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install 'hermes-supersearch==0.13.0'
+
+base=https://raw.githubusercontent.com/hermes-labs-ai/supersearch/a6c65932deea1df4345a98c9c87a22d76de312d9/product_evaluation/results/live-final
+for receipt in Q1.serial.json Q2.serial.json; do
+    curl -fsSL "$base/$receipt" -o "$receipt" &&
+        supersearch receipt-coverage "$receipt"
+done
+```
+
+Find the rows where `result_count` is zero. Which sources returned zero
+results after completing the search? Which source failed even though the
+tool returned results from other sources?
+
+In the first receipt, the status is `ok` with six results. Hacker News and
+GitHub both completed and returned zero results. In the second receipt,
+the status is `partial` with nine results. arXiv failed, so the agent has
+no basis to say that arXiv found nothing. Report partial coverage if the
+answer depends on that source. Use the original tool results to check
+whether the returned documents support the answer.
+
 ## Judging answers and trajectories
 
 A good trajectory is not just "many tool calls". A good trajectory uses
