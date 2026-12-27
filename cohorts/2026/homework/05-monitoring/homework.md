@@ -364,7 +364,7 @@ Frameworks like
 take it even further: you get a hosted dashboard, automatic
 instrumentation for Pydantic AI agents, and structured logging - all
 with minimal code. We used Logfire in the
-[dlt workshop homework](../workshops/dlt/homework.md), where we
+[dlt workshop homework](../../workshops/dlt/homework.md), where we
 instrumented an agent and pulled the traces back out with dlt. This
 homework is the manual version of the same idea: same OTel standard
 underneath, just more hands-on.
