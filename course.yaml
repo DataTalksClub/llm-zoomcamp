@@ -40,3 +40,30 @@ instructors:
   - name: Timur Kamaliev
     url: https://www.linkedin.com/in/timurkamaliev/
 weekly_commitment: Free. Plan for about 10 hours a week during the cohort.
+syllabus:
+  - title: "Module 1: Agentic RAG"
+    slug: 01-agentic-rag
+    summary: "Build an agentic RAG assistant over a course FAQ dataset, from ingestion and search to prompting."
+  - title: "Module 2: Vector Search"
+    slug: 02-vector-search
+    summary: "Create embeddings and compare vector-search approaches, then connect vector retrieval to RAG."
+  - title: "Module 3: Orchestration"
+    slug: 03-orchestration
+    summary: "Orchestrate context, RAG, and single- and multi-agent workflows with Kestra."
+  - title: "Workshop: Data Ingestion"
+    summary: "Build dlt pipelines to ingest and analyze LLM traces."
+  - title: "Module 4: Evaluation"
+    slug: 04-evaluation
+    summary: "Generate ground truth and evaluate search, RAG answers, and agents with practical metrics."
+  - title: "Module 5: Monitoring"
+    slug: 05-monitoring
+    summary: "Capture application metrics and feedback in PostgreSQL and inspect them in a dashboard."
+  - title: "Module 6: Best Practices"
+    slug: 06-best-practices
+    summary: "Improve retrieval with hybrid search, reranking, and LangChain-based workflows."
+  - title: "Module 7: End-to-End Project"
+    slug: 07-project-example
+    summary: "Assemble and evaluate an end-to-end RAG application with an interface, monitoring, and containers."
+  - title: "Capstone Project"
+    project: project1
+    summary: "Ship a complete end-to-end project of your choice from scratch."
