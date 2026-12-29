@@ -90,16 +90,13 @@ This flow demonstrates a basic AI agent that summarizes text with controllable l
 
 Flow: [`5_web_research_agent.yaml`](flows/5_web_research_agent.yaml)
 
-This flow demonstrates an agent with autonomous tool usage:
+This flow combines an automatic web retriever with an agent-callable filesystem tool:
 
-1. Receives a research prompt (e.g., "Latest trends in workflow orchestration")
-2. Decides to use the web search tool to gather information
-3. Evaluates search results and determines if more searches are needed
-4. Synthesizes findings into a structured markdown report
-5. Saves the report to a file using the filesystem tool
+1. Tavily retrieves web context using the research prompt.
+2. The agent decides which retrieved material to use and synthesizes it into a Markdown report.
+3. The agent saves the report with the filesystem tool.
 
-
-The agent autonomously decides when to use tools, can loop (search → evaluate → search again) until satisfied, and you only specify the goal — not the exact steps.
+Tavily is configured under `contentRetrievers`, so the agent does not decide whether to run the search or issue follow-up searches. In contrast, the `TavilyWebSearch` example under `tools` above shows how to make search available for the agent to call.
 
 ## Agent Tools Available in Kestra
 
