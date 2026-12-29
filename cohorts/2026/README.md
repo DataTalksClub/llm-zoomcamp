@@ -8,19 +8,19 @@ Important links:
 - [Course management platform](https://datatalks.club/courses/llm-zoomcamp/2026)
 
 
-[**Module 1: Agentic RAG**](01-agentic-rag)
+[**Module 1: Agentic RAG**](../../01-agentic-rag)
 
 * [Homework](homework/01-agentic-rag/homework.md)
 
-[**Module 2: Vector Search**](02-vector-search/)
+[**Module 2: Vector Search**](../../02-vector-search/)
 
 * [Homework](homework/02-vector-search/homework.md)
 
-[**Module 3: Orchestration**](03-orchestration/)
+[**Module 3: Orchestration**](../../03-orchestration/)
 
 * [Homework](homework/03-orchestration/homework.md)
 
-[**Module 4: Evaluation**](04-evaluation/)
+[**Module 4: Evaluation**](../../04-evaluation/)
 
 * [Homework](homework/04-evaluation/homework.md)
 
@@ -30,12 +30,12 @@ Important links:
 * [Sign up](https://luma.com/3sint80a)
 
 
-[**Module 5: Monitoring**](05-monitoring/)
+[**Module 5: Monitoring**](../../05-monitoring/)
 
 * [Homework](homework/05-monitoring/homework.md)
 
-[**Module 6: Best Practices**](06-best-practices/)
+[**Module 6: Best Practices**](../../06-best-practices/)
 
-[**Module 7: Project**](07-project-example/)
+[**Module 7: Project**](../../07-project-example/)
 
 * [Capstone project guidelines](../../project.md)
