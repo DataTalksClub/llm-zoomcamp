@@ -26,6 +26,7 @@ so you usually only need to change the `base_url`, API key, and model name.
 * [OVH AI Endpoints](https://endpoints.ai.cloud.ovh.net/) (rate-limited free API access)
 * [HuggingFace Inference](https://huggingface.co/docs/inference-providers/pricing) (minimal: ~$0.10/month routed-inference credit, then pay-as-you-go)
 * [wit.ai](https://wit.ai/) (Meta's NLP service, free)
+* [Free LLM API Hub](https://freellmapihub.com/) (not a provider: an open dataset of free-tier and trial-credit providers, each entry dated and sourced; no-auth JSON API and CSV)
 
 ### Free signup credits, then paid
 
